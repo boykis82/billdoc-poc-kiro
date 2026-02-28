@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.cache.ReferenceDataCachePropertyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.024Z" hostname="realimpactui-MacBookAir.local" time="0.075">
+  <properties/>
+  <testcase name="clearShouldInvalidateCache" classname="com.billing.billdoc.impl.cache.ReferenceDataCachePropertyTest" time="0.038"/>
+  <testcase name="cacheMissShouldQueryDbAndCache" classname="com.billing.billdoc.impl.cache.ReferenceDataCachePropertyTest" time="0.01"/>
+  <testcase name="loadAllThenGetShouldReturnConsistentData" classname="com.billing.billdoc.impl.cache.ReferenceDataCachePropertyTest" time="0.026"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.062753, ReferenceDataCachePropertyTest:clearShouldInvalidateCache = 
+                              |-----------------------jqwik-----------------------
+tries = 50                    | # of calls to property
+checks = 50                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 8          | # of edge cases tried in current run
+seed = 3129217834045536004    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.073394, ReferenceDataCachePropertyTest:cacheMissShouldQueryDbAndCache = 
+                              |-----------------------jqwik-----------------------
+tries = 50                    | # of calls to property
+checks = 50                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 8          | # of all combined edge cases
+edge-cases#tried = 7          | # of edge cases tried in current run
+seed = 8861854662248748202    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.099574, ReferenceDataCachePropertyTest:loadAllThenGetShouldReturnConsistentData = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 14         | # of edge cases tried in current run
+seed = 9123743131556459866    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

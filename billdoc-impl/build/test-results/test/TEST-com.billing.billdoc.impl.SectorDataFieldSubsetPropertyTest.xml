@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.SectorDataFieldSubsetPropertyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:09.719Z" hostname="realimpactui-MacBookAir.local" time="0.261">
+  <properties/>
+  <testcase name="filteredContentShouldPreserveMatchingValues" classname="com.billing.billdoc.impl.SectorDataFieldSubsetPropertyTest" time="0.102"/>
+  <testcase name="filteredContentShouldNotContainExtraFields" classname="com.billing.billdoc.impl.SectorDataFieldSubsetPropertyTest" time="0.034"/>
+  <testcase name="filteredContentKeysShouldBeSubsetOfLayoutFields" classname="com.billing.billdoc.impl.SectorDataFieldSubsetPropertyTest" time="0.058"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:09.888450, SectorDataFieldSubsetPropertyTest:filteredContentShouldPreserveMatchingValues = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 132        | # of all combined edge cases
+edge-cases#tried = 44         | # of edge cases tried in current run
+seed = 8369577432062116148    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:09.922738, SectorDataFieldSubsetPropertyTest:filteredContentShouldNotContainExtraFields = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 13         | # of edge cases tried in current run
+seed = -6422165361704031975   | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:09.980480, SectorDataFieldSubsetPropertyTest:filteredContentKeysShouldBeSubsetOfLayoutFields = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 132        | # of all combined edge cases
+edge-cases#tried = 33         | # of edge cases tried in current run
+seed = 6982306580921390879    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[2월 28, 2026 7:16:09 오후 net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+정보: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+]]></system-err>
+</testsuite>

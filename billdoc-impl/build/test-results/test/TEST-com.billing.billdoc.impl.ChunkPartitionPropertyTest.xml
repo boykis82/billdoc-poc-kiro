@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.ChunkPartitionPropertyTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:09.552Z" hostname="realimpactui-MacBookAir.local" time="0.166">
+  <properties/>
+  <testcase name="chunkPartitionShouldPreserveOrder" classname="com.billing.billdoc.impl.ChunkPartitionPropertyTest" time="0.096"/>
+  <testcase name="eachChunkShouldNotExceedChunkSize" classname="com.billing.billdoc.impl.ChunkPartitionPropertyTest" time="0.022"/>
+  <testcase name="chunkPartitionShouldCoverAllElements" classname="com.billing.billdoc.impl.ChunkPartitionPropertyTest" time="0.018"/>
+  <testcase name="chunkPartitionShouldPreserveAllUniqueElements" classname="com.billing.billdoc.impl.ChunkPartitionPropertyTest" time="0.012"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:09.663475, ChunkPartitionPropertyTest:chunkPartitionShouldPreserveOrder = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 20         | # of all combined edge cases
+edge-cases#tried = 18         | # of edge cases tried in current run
+seed = 1927026938552877651    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:09.686787, ChunkPartitionPropertyTest:eachChunkShouldNotExceedChunkSize = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 20         | # of all combined edge cases
+edge-cases#tried = 19         | # of edge cases tried in current run
+seed = -8780199214322841819   | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:09.706356, ChunkPartitionPropertyTest:chunkPartitionShouldCoverAllElements = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 20         | # of all combined edge cases
+edge-cases#tried = 20         | # of edge cases tried in current run
+seed = 8856231923994925227    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:09.719372, ChunkPartitionPropertyTest:chunkPartitionShouldPreserveAllUniqueElements = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 20         | # of all combined edge cases
+edge-cases#tried = 11         | # of edge cases tried in current run
+seed = -5468506685724819514   | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

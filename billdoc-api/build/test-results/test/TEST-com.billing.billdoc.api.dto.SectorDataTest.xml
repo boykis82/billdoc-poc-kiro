@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.api.dto.SectorDataTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:07.454Z" hostname="realimpactui-MacBookAir.local" time="0.043">
+  <properties/>
+  <testcase name="get() - null 값에 대해 null을 반환한다" classname="com.billing.billdoc.api.dto.SectorDataTest" time="0.028"/>
+  <testcase name="Builder 패턴으로 SectorData를 생성할 수 있다" classname="com.billing.billdoc.api.dto.SectorDataTest" time="0.004"/>
+  <testcase name="get() - content에서 올바른 타입의 값을 반환한다" classname="com.billing.billdoc.api.dto.SectorDataTest" time="0.002"/>
+  <testcase name="get() - 타입 불일치 시 sectorId, key, 기대/실제 타입을 포함한 ClassCastException을 던진다" classname="com.billing.billdoc.api.dto.SectorDataTest" time="0.001"/>
+  <testcase name="get() - 존재하지 않는 키에 대해 null을 반환한다" classname="com.billing.billdoc.api.dto.SectorDataTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

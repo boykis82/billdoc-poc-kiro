@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.billing.billdoc.impl.mapper.SectorLayoutMapper">
+
+    <select id="selectLayouts"
+            resultType="com.billing.billdoc.api.dto.SectorLayoutMeta">
+        SELECT TENANT_ID      AS tenantId,
+               BILL_TYPE_CD   AS billTypeCd,
+               SECTOR_ID      AS sectorId,
+               SECTOR_NM      AS sectorName,
+               LAYOUT_SCHEMA  AS layoutSchema,
+               DISPLAY_ORDER  AS displayOrder
+          FROM BILL_SECTOR_LAYOUT
+         WHERE TENANT_ID    = #{tenantId}
+           AND BILL_TYPE_CD = #{billTypeCd}
+           AND USE_YN       = 'Y'
+         ORDER BY DISPLAY_ORDER
+    </select>
+
+</mapper>

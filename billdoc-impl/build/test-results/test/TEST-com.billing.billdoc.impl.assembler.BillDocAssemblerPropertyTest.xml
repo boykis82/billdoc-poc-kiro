@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.assembler.BillDocAssemblerPropertyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.007Z" hostname="realimpactui-MacBookAir.local" time="0.017">
+  <properties/>
+  <testcase name="processedSectorsPlusErrorsShouldEqualInputSectors" classname="com.billing.billdoc.impl.assembler.BillDocAssemblerPropertyTest" time="0.006"/>
+  <testcase name="allSectorsShouldBeProcessedEvenWithMixedFailures" classname="com.billing.billdoc.impl.assembler.BillDocAssemblerPropertyTest" time="0.01"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.014906, BillDocAssemblerPropertyTest:processedSectorsPlusErrorsShouldEqualInputSectors = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 3          | # of all combined edge cases
+edge-cases#tried = 3          | # of edge cases tried in current run
+seed = -4436516639544943905   | random seed to reproduce generated values
+
+
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.017 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.018 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.019 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.020 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.021 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.022 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.023 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+19:16:10.024 [Test worker] WARN com.billing.billdoc.impl.assembler.BillDocAssembler -- 섹터 처리 중 예기치 않은 오류 [sectorId=S002, accountId=1000000001]: S002 처리 실패
+timestamp = 2026-02-28T19:16:10.024906, BillDocAssemblerPropertyTest:allSectorsShouldBeProcessedEvenWithMixedFailures = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 3          | # of all combined edge cases
+edge-cases#tried = 3          | # of edge cases tried in current run
+seed = 4065511045706100496    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

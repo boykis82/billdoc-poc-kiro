@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.resolver.BillTypeResolverTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:09.528Z" hostname="realimpactui-MacBookAir.local" time="0.007">
+  <properties/>
+  <testcase name="무선 + 유선 혼합이면 INTEGRATED를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="null 계약 목록이면 IllegalArgumentException을 던진다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="빈 계약 목록이면 IllegalArgumentException을 던진다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="유선만 존재하면 IllegalStateException을 던진다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <testcase name="무선 계약 단건이면 WIRELESS를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="비회선만 존재하면 IllegalStateException을 던진다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="MVNO 계약 단건이면 MVNO를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <testcase name="무선 + 비회선 혼합이면 INTEGRATED를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <testcase name="무선 + 유선 + 비회선 혼합이면 INTEGRATED를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <testcase name="유선 + 비회선만 존재하면 IllegalStateException을 던진다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <testcase name="MVNO 계약만 존재하면 MVNO를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.001"/>
+  <testcase name="무선 계약만 존재하면 WIRELESS를 반환한다" classname="com.billing.billdoc.impl.resolver.BillTypeResolverTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

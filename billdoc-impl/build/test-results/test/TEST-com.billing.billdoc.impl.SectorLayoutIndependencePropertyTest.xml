@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.SectorLayoutIndependencePropertyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:09.980Z" hostname="realimpactui-MacBookAir.local" time="0.027">
+  <properties/>
+  <testcase name="differentTenantsShouldHaveIndependentLayouts" classname="com.billing.billdoc.impl.SectorLayoutIndependencePropertyTest" time="0.017"/>
+  <testcase name="layoutMetaMapShouldContainOnlyMatchingTenantAndBillType" classname="com.billing.billdoc.impl.SectorLayoutIndependencePropertyTest" time="0.01"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:09.997922, SectorLayoutIndependencePropertyTest:differentTenantsShouldHaveIndependentLayouts = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 11         | # of edge cases tried in current run
+seed = 6264693769657016481    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.008011, SectorLayoutIndependencePropertyTest:layoutMetaMapShouldContainOnlyMatchingTenantAndBillType = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 14         | # of edge cases tried in current run
+seed = -2349881754833875390   | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[2월 28, 2026 7:16:09 오후 net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+정보: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+2월 28, 2026 7:16:09 오후 net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+정보: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.json.SectorJsonParseErrorPropertyTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.169Z" hostname="realimpactui-MacBookAir.local" time="0.023">
+  <properties/>
+  <testcase name="invalidJsonShouldThrowWithSectorIdAndAccountId" classname="com.billing.billdoc.impl.json.SectorJsonParseErrorPropertyTest" time="0.023"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.192559, SectorJsonParseErrorPropertyTest:invalidJsonShouldThrowWithSectorIdAndAccountId = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 48         | # of all combined edge cases
+edge-cases#tried = 15         | # of edge cases tried in current run
+seed = 9145090145560862309    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

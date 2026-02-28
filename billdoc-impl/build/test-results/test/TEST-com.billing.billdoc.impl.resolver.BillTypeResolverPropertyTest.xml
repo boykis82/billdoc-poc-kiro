@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.resolver.BillTypeResolverPropertyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.269Z" hostname="realimpactui-MacBookAir.local" time="0.009">
+  <properties/>
+  <testcase name="mixedContractsShouldResolveToIntegrated" classname="com.billing.billdoc.impl.resolver.BillTypeResolverPropertyTest" time="0.005"/>
+  <testcase name="wirelessOnlyContractsShouldResolveToWireless" classname="com.billing.billdoc.impl.resolver.BillTypeResolverPropertyTest" time="0.002"/>
+  <testcase name="mvnoOnlyContractsShouldResolveToMvno" classname="com.billing.billdoc.impl.resolver.BillTypeResolverPropertyTest" time="0.001"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.275422, BillTypeResolverPropertyTest:mixedContractsShouldResolveToIntegrated = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 2          | # of all combined edge cases
+edge-cases#tried = 2          | # of edge cases tried in current run
+seed = -3709899567100415157   | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.277371, BillTypeResolverPropertyTest:wirelessOnlyContractsShouldResolveToWireless = 
+                              |-----------------------jqwik-----------------------
+tries = 10                    | # of calls to property
+checks = 10                   | # of not rejected calls
+generation = EXHAUSTIVE       | parameters are exhaustively generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 0          | # of all combined edge cases
+edge-cases#tried = 0          | # of edge cases tried in current run
+seed = -8387772680544909474   | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.279093, BillTypeResolverPropertyTest:mvnoOnlyContractsShouldResolveToMvno = 
+                              |-----------------------jqwik-----------------------
+tries = 10                    | # of calls to property
+checks = 10                   | # of not rejected calls
+generation = EXHAUSTIVE       | parameters are exhaustively generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 0          | # of all combined edge cases
+edge-cases#tried = 0          | # of edge cases tried in current run
+seed = -3967235709710566190   | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

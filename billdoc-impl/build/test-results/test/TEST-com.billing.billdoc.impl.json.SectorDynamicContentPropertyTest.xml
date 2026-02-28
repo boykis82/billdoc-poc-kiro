@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.json.SectorDynamicContentPropertyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.099Z" hostname="realimpactui-MacBookAir.local" time="0.07">
+  <properties/>
+  <testcase name="addingNewKeyShouldNotAffectExistingKeys" classname="com.billing.billdoc.impl.json.SectorDynamicContentPropertyTest" time="0.017"/>
+  <testcase name="contentKeySetShouldMatchOriginalKeys" classname="com.billing.billdoc.impl.json.SectorDynamicContentPropertyTest" time="0.037"/>
+  <testcase name="allKeysShouldBeAccessibleAfterParsing" classname="com.billing.billdoc.impl.json.SectorDynamicContentPropertyTest" time="0.016"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.116929, SectorDynamicContentPropertyTest:addingNewKeyShouldNotAffectExistingKeys = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 96         | # of all combined edge cases
+edge-cases#tried = 19         | # of edge cases tried in current run
+seed = 4952881768584592374    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.153645, SectorDynamicContentPropertyTest:contentKeySetShouldMatchOriginalKeys = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 12         | # of all combined edge cases
+edge-cases#tried = 7          | # of edge cases tried in current run
+seed = 5768653800200065556    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.169749, SectorDynamicContentPropertyTest:allKeysShouldBeAccessibleAfterParsing = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 12         | # of all combined edge cases
+edge-cases#tried = 12         | # of edge cases tried in current run
+seed = 3097503164008917770    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

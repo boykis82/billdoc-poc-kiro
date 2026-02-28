@@ -1,0 +1,4 @@
+rootProject.name = 'billdoc'
+
+include 'billdoc-api'
+include 'billdoc-impl'

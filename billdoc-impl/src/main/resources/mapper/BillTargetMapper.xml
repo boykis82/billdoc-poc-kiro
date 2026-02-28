@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.billing.billdoc.impl.mapper.BillTargetMapper">
+
+    <select id="selectBillTargets"
+            resultType="com.billing.billdoc.impl.mapper.BillTargetRow">
+        SELECT BILL_YM        AS billYm,
+               BILL_ACCT_ID   AS billAccountId,
+               TENANT_ID      AS tenantId,
+               BILL_TYPE_CD   AS billTypeCd,
+               PROCESS_STATUS AS processStatus
+          FROM BILL_TARGET
+         WHERE BILL_YM   = #{billYm}
+           AND TENANT_ID = #{tenantId}
+         ORDER BY BILL_ACCT_ID
+        OFFSET #{offset} ROWS FETCH NEXT #{limit} ROWS ONLY
+    </select>
+
+</mapper>

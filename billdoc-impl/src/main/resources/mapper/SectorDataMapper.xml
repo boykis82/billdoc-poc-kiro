@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.billing.billdoc.impl.mapper.SectorDataMapper">
+
+    <select id="selectByAccountIds"
+            resultType="com.billing.billdoc.impl.mapper.SectorDataRow">
+        SELECT BILL_ACCT_ID   AS billAccountId,
+               TENANT_ID      AS tenantId,
+               BILL_TYPE_CD   AS billTypeCd,
+               SECTOR_ID      AS sectorId,
+               BILL_YM        AS billYm,
+               CONTENT        AS content
+          FROM BILL_SECTOR_DATA
+         WHERE BILL_YM   = #{billYm}
+           AND TENANT_ID = #{tenantId}
+           AND BILL_ACCT_ID IN
+               <foreach collection="accountIds" item="id" open="(" separator="," close=")">
+                   #{id}
+               </foreach>
+         ORDER BY BILL_ACCT_ID, SECTOR_ID
+    </select>
+
+    <select id="selectByAccountId"
+            resultType="com.billing.billdoc.impl.mapper.SectorDataRow">
+        SELECT BILL_ACCT_ID   AS billAccountId,
+               TENANT_ID      AS tenantId,
+               BILL_TYPE_CD   AS billTypeCd,
+               SECTOR_ID      AS sectorId,
+               BILL_YM        AS billYm,
+               CONTENT        AS content
+          FROM BILL_SECTOR_DATA
+         WHERE BILL_YM      = #{billYm}
+           AND TENANT_ID    = #{tenantId}
+           AND BILL_ACCT_ID = #{accountId}
+         ORDER BY SECTOR_ID
+    </select>
+
+</mapper>

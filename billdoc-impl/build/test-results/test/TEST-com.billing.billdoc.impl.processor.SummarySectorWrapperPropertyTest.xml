@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-02-28T10:16:10.251Z" hostname="realimpactui-MacBookAir.local" time="0.018">
+  <properties/>
+  <testcase name="getUnpaidAmountShouldMatchMapValue" classname="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" time="0.004"/>
+  <testcase name="missingKeysShouldReturnDefaults" classname="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" time="0.002"/>
+  <testcase name="getContractCountShouldMatchMapValue" classname="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" time="0.004"/>
+  <testcase name="getAccountIdShouldMatchMapValue" classname="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" time="0.003"/>
+  <testcase name="getBilledAmountShouldMatchMapValue" classname="com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest" time="0.004"/>
+  <system-out><![CDATA[timestamp = 2026-02-28T19:16:10.256345, SummarySectorWrapperPropertyTest:getUnpaidAmountShouldMatchMapValue = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 5          | # of all combined edge cases
+edge-cases#tried = 5          | # of edge cases tried in current run
+seed = 5526928766064036437    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.257782, SummarySectorWrapperPropertyTest:missingKeysShouldReturnDefaults = 
+                              |-----------------------jqwik-----------------------
+tries = 50                    | # of calls to property
+checks = 50                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 0          | # of all combined edge cases
+edge-cases#tried = 0          | # of edge cases tried in current run
+seed = 266043296673222508     | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.261488, SummarySectorWrapperPropertyTest:getContractCountShouldMatchMapValue = 
+                              |-----------------------jqwik-----------------------
+tries = 101                   | # of calls to property
+checks = 101                  | # of not rejected calls
+generation = EXHAUSTIVE       | parameters are exhaustively generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 0          | # of all combined edge cases
+edge-cases#tried = 0          | # of edge cases tried in current run
+seed = 4305871297165018426    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.265407, SummarySectorWrapperPropertyTest:getAccountIdShouldMatchMapValue = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 4          | # of all combined edge cases
+edge-cases#tried = 4          | # of edge cases tried in current run
+seed = 6034240997861328386    | random seed to reproduce generated values
+
+
+timestamp = 2026-02-28T19:16:10.269704, SummarySectorWrapperPropertyTest:getBilledAmountShouldMatchMapValue = 
+                              |-----------------------jqwik-----------------------
+tries = 200                   | # of calls to property
+checks = 200                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 5          | # of all combined edge cases
+edge-cases#tried = 5          | # of edge cases tried in current run
+seed = 3857149158521238656    | random seed to reproduce generated values
+
+
+]]></system-out>
+  <system-err><![CDATA[2월 28, 2026 7:16:10 오후 net.jqwik.engine.execution.CheckedProperty maybeWarnOnMultipleTriesWithoutForallParameters
+경고: Running Property [SummarySectorWrapperPropertyTest:missingKeysShouldReturnDefaults] in container [com.billing.billdoc.impl.processor.SummarySectorWrapperPropertyTest] without any @ForAll parameters for 50 tries.
+    Maybe you want to change it into an @Example?
+]]></system-err>
+</testsuite>

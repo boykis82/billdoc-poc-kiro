@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.billing.billdoc.impl.mapper.ReferenceDataMapper">
+
+    <select id="selectAll"
+            resultType="com.billing.billdoc.impl.mapper.ReferenceDataRow">
+        SELECT CATEGORY AS category,
+               CODE     AS code,
+               NAME     AS name
+          FROM BILL_REFERENCE_DATA
+         WHERE USE_YN = 'Y'
+    </select>
+
+    <select id="selectByKey" resultType="string">
+        SELECT NAME
+          FROM BILL_REFERENCE_DATA
+         WHERE CATEGORY = #{category}
+           AND CODE     = #{code}
+           AND USE_YN   = 'Y'
+    </select>
+
+</mapper>

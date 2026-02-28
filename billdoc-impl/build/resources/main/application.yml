@@ -1,0 +1,3 @@
+billdoc:
+  chunk-size: 500
+  mode: batch
